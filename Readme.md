@@ -1,23 +1,285 @@
-<h1 align="center">Hi 👋, I'm Arpit</h1>
-<h3 align="center">Full stack developer by day 💻, debugger by night 🐛🔧</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=a-r-p-i-t-jain&label=Profile%20views&color=0e75b6&style=flat" alt="a-r-p-i-t-jain" /> </p>
+# Hi 👋, I'm Arpit Jain
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=a-r-p-i-t-jain" alt="a-r-p-i-t-jain" /></a> </p>
-<img align="right" alt="Coding" width="400" src="./programming.gif" />
-- 🔭 I’m currently working on **my new portfolio**
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=25&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Backend+Developer;Spring+Boot+%7C+Java+Developer;Microservices+Enthusiast;Building+Scalable+Systems;Always+Learning+Something+New"/>
 
-- 💬 Ask me about **anything**
+</div>
 
-- 📫 How to reach me **aj748694@gmail.com**
+---
 
-- ⚡ I can debug code faster than **I can finish a pizza slice 🍕💨**
+```text
+                  ███████████████████████████████████████
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/arpit-jain-b7b940257" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="arpit-jain-b7b940257" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/arpit--jain" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="arpit--jain" height="30" width="40" /></a>
+                        ____             _ _
+                       / __ \____ ______(_) /_
+                      / /_/ / __ `/ ___/ / __/
+                     / ____/ /_/ / /  / / /_
+                    /_/    \__,_/_/  /_/\__/
+
+██████████████████████████████████████████████████████████
+
+OS              :: Windows 11 + Ubuntu
+Role            :: Backend Developer
+Education       :: B.Tech Information Technology
+Location        :: India
+
+Languages       :: Java • JavaScript • SQL • C++
+
+Backend         :: Spring Boot • Node.js • Express
+
+Frontend        :: React • Redux Toolkit
+
+Database        :: PostgreSQL • MySQL • MongoDB
+
+DevOps          :: Docker • Kafka • Git
+
+Learning        :: Redis • Kubernetes • AWS
+
+Interests       :: System Design • Microservices • AI
+
+Status          :: Building production-ready backend systems
+
+██████████████████████████████████████████████████████████
+```
+
+---
+
+# 🚀 About Me
+
+```java
+public class Arpit {
+
+    String role = "Backend Developer";
+
+    String[] languages = {
+        "Java",
+        "JavaScript",
+        "SQL"
+    };
+
+    String[] backend = {
+        "Spring Boot",
+        "Node.js",
+        "Microservices"
+    };
+
+    String[] databases = {
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB"
+    };
+
+    String[] interests = {
+        "Distributed Systems",
+        "System Design",
+        "Cloud",
+        "AI"
+    };
+
+}
+```
+
+---
+
+# 💻 Tech Stack
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=java,spring,js,react,nodejs,express,mysql,postgres,mongodb,docker,kafka,git,github,linux,vscode,idea"/>
+
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> </p>
+---
+
+# 🌟 Featured Projects
+
+### 🚀 Smart Expense Tracker
+
+> Production-ready Expense Management Platform using Spring Boot Microservices.
+
+✔ Authentication Service
+
+✔ API Gateway
+
+✔ Kafka Event Streaming
+
+✔ Docker
+
+✔ PostgreSQL
+
+---
+
+### 🔐 Authentication Service
+
+JWT Authentication
+
+Refresh Tokens
+
+Role Based Authorization
+
+Email Verification
+
+Password Reset
+
+Spring Security
+
+---
+
+### 🎨 DoodleSense
+
+AI Powered Sketch Recognition
+
+Canvas Based Drawing
+
+Computer Vision
+
+Hackathon Project
+
+---
+
+### 🌍 Geospatial AI Agent
+
+Natural Language GIS Queries
+
+FastAPI
+
+GeoPandas
+
+Rasterio
+
+Earth Engine
+
+---
+
+### 🎬 Almost Animation
+
+2D Animation Content Creator
+
+25K+ Followers
+
+Hand Drawn Animation
+
+---
+
+# 📊 GitHub Stats
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 📈 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true"/>
+
+</p>
+
+---
+
+# 🐍 Contribution Snake
+
+<p align="center">
+
+<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg"/>
+
+</p>
+
+---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&margin-w=15&no-frame=true"/>
+
+</p>
+
+---
+
+# 📫 Connect With Me
+
+<p align="center">
+
+<a href="YOUR_LINKEDIN">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
+</a>
+
+<a href="YOUR_PORTFOLIO">
+<img src="https://skillicons.dev/icons?i=github"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL">
+<img src="https://skillicons.dev/icons?i=gmail"/>
+</a>
+
+</p>
+
+---
+
+# 📌 Current Focus
+
+```text
+✓ Spring Boot
+
+✓ Microservices
+
+✓ Docker
+
+✓ Kafka
+
+✓ PostgreSQL
+
+✓ Redis
+
+✓ System Design
+
+✓ Cloud
+
+✓ Building Production Ready APIs
+```
+
+---
+
+# ⚡ Fun Fact
+
+```text
+while(alive){
+
+    Eat();
+
+    Code();
+
+    Learn();
+
+    Build();
+
+    Repeat();
+
+}
+```
+
+---
+
+<div align="center">
+
+![](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=blue)
+
+⭐ Thanks for visiting my profile!
+
+</div>
