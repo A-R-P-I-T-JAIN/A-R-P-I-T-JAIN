@@ -213,7 +213,7 @@ Natural Language GIS Analysis
 > Enable GitHub Actions and replace A-R-P-I-T-JAIN.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/A-R-P-I-T-JAIN/A-R-P-I-T-JAIN/output/github-contribution-grid-snake-dark.svg"/>
+<img src="https://raw.githubusercontent.com/A-R-P-I-T-JAIN/output/github-contribution-grid-snake-dark.svg"/>
 </p>
 
 ---
@@ -255,7 +255,7 @@ Natural Language GIS Analysis
 </a>
 
 <a href="https://leetcode.com/arpit--jain">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
+<img src="https://skillicons.dev/icons?i=leetcode"/>
 </a>
 
 </p>
