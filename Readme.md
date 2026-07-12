@@ -13,11 +13,6 @@
 <tr>
 <td width="52%" valign="top">
 
-<!-- ====================================================== -->
-<!-- PASTE YOUR ASCII PORTRAIT BELOW                        -->
-<!-- Replace EVERYTHING inside the code block               -->
-<!-- ====================================================== -->
-
 ```text
 @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 @@@@@@@@@@@@@@@@@@@@@@@@@@#*+=+#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
@@ -76,15 +71,15 @@ Education   : B.Tech IT
 
 Languages   : Java
               JavaScript
-              SQL
-              C++
+              C#
 
 Backend     : Spring Boot
               Node.js
               Express
+              Asp.Net
 
 Frontend    : React
-              Redux Toolkit
+              Vue1
 
 Database    : PostgreSQL
               MySQL
@@ -122,14 +117,14 @@ public class Arpit {
     String[] languages = {
         "Java",
         "JavaScript",
-        "SQL",
-        "C++"
+        "C#",
     };
 
     String[] backend = {
         "Spring Boot",
         "Node.js",
-        "Microservices"
+        "Microservices",
+        "Asp.Net"
     };
 
     String[] databases = {
@@ -187,12 +182,12 @@ Natural Language GIS Analysis
 # 📊 GitHub Statistics
 
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=A-R-P-I-T-JAIN&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=A-R-P-I-T-JAIN&theme=tokyonight&hide_border=true"/>
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=A-R-P-I-T-JAIN&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
@@ -200,7 +195,7 @@ Natural Language GIS Analysis
 # 📈 Activity Graph
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=A-R-P-I-T-JAIN&theme=tokyo-night&hide_border=true"/>
 </p>
 
 ---
@@ -208,17 +203,17 @@ Natural Language GIS Analysis
 # 🏆 GitHub Trophies
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&margin-w=15"/>
+<img src="https://github-profile-trophy.vercel.app/?username=A-R-P-I-T-JAIN&theme=tokyonight&no-frame=true&margin-w=15"/>
 </p>
 
 ---
 
 # 🐍 Contribution Snake
 
-> Enable GitHub Actions and replace YOUR_GITHUB_USERNAME.
+> Enable GitHub Actions and replace A-R-P-I-T-JAIN.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg"/>
+<img src="https://raw.githubusercontent.com/A-R-P-I-T-JAIN/A-R-P-I-T-JAIN/output/github-contribution-grid-snake-dark.svg"/>
 </p>
 
 ---
@@ -247,19 +242,19 @@ Natural Language GIS Analysis
 
 <p align="center">
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<a href="https://github.com/A-R-P-I-T-JAIN">
 <img src="https://skillicons.dev/icons?i=github"/>
 </a>
 
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+<a href="https://linkedin.com/in/arpit-jain-b7b940257">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:aj748694@gmail.com">
 <img src="https://skillicons.dev/icons?i=gmail"/>
 </a>
 
-<a href="https://leetcode.com/YOUR_LEETCODE">
+<a href="https://leetcode.com/arpit--jain">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 
@@ -282,7 +277,7 @@ while(alive){
 ---
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=blue"/>
+<img src="https://komarev.com/ghpvc/?username=A-R-P-I-T-JAIN&style=for-the-badge&color=blue"/>
 </p>
 
 <div align="center">
@@ -292,16 +287,3 @@ while(alive){
 If you like my work, consider giving a ⭐ to my repositories.
 
 </div>
-
-<!--
-======================================================
-REPLACE THESE VALUES
-
-YOUR_GITHUB_USERNAME
-YOUR_LINKEDIN
-YOUR_EMAIL
-YOUR_LEETCODE
-
-Paste your ASCII art in the marked section.
-======================================================
--->
