@@ -1,289 +1,82 @@
-
-# Hi 👋, I'm Arpit Jain
+<h1 align="center">Arpit Jain</h1>
+<h3 align="center">Backend & Full-Stack Engineer · MTech @ NIT Warangal</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=24&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Backend+Developer;Spring+Boot+Developer;Microservices+Enthusiast;Always+Building+Something+Cool" />
+  I build scalable backend systems and full-stack applications with Java, Spring Boot, and C#/ASP.NET Core,<br/>
+  with a focus on microservices, secure APIs, and real-time systems.
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/arpit-jain-b7b940257"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:aj748694@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://leetcode.com/arpit--jain"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
 </p>
 
 ---
 
-# 💻 Terminal
+## About
 
-<table>
-<tr>
-<td width="52%" valign="top">
-
-```text
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@@@@@@@@#*+=+#@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@@@*:.........:.....=@@@@@@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@+:...:...........:.:....=@@@@@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@*:::..::.......................#@@@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@#::.......:.....:...........:....::+@@@@@@@@@@@@@@@@@
-@@@@@@@@@@@-::...........:......::...............@@@@@@@@@@@@@@@@
-@@@@@@@@@=:......::...............:....:.......:..@@@@@@@@@@@@@@@
-@@@@@@@@*::...::::.::..:............:...:....:..:..#@@@@@@@@@@@@@
-@@@@@@@@:....:..::..:::.::.:::..................:...%@@@@@@@@@@@@
-@@@@@@@#....:.::.....:::.....:...............:.......#@@@@@@@@@@@
-@@@@@@@#::.::.:::.........:.::....--+++==:..........::@@@@@@@@@@@
-@@@@@@@#.:..:...:.......:-==++++*****++=:.............*@@@@@@@@@@
-@@@@@@@=:..::::.....::-+##%%%%%%##*=---::::............@@@@@@@@@@
-@@@@@@@-:........::-=*#%%%%%%%%#####+--:::--:.......=#-@@@@@@@@@@
-@@@@@@@*:....::::-+*#%%%%%%%%%%%%%%%%#*==+++=..:....*@@@@@@@@@@@@
-@@@@@@@@=:....-=+#%%@@@@%%%%@@@@@%%*-::---:=+=......+@@@@@@@@@@@@
-@@@@@@@@@-:..:*###%%%%%%%@@%%%%#*-::=*####*+++-.....-@@@@@@@@@@@@
-@@@@@@@@@@-..:*+=-::::-=+#####*+==++**++++***+=:..:=+*@@@@@@@@@@@
-@@@@@@@@@@@:..+=**##**+=++#%%%#*+++@=::*==+***+-.:*##+#@@@@@@@@@@
-@@@@@@@@@@@@.:=**+*-:=++=*#%%#********##**###**+-****+#@@@@@@@@@@
-@@@@@@@@@@@@-:=**=+##****##%%##***####%%%%%%##*+=*#*++@@@@@@@@@@@
-@@@@@@@@@@@@*=+*#######%%#%%%%#***###%%%%%%%#**++*++++@@@@@@@@@@@
-@@@@@@@@@@@@+**##%@%%%%%%##%%%##***#%%%%%%%%#**+++*++#@@@@@@@@@@@
-@@@@@@@@@@@@+++*#%@@@@@%%#%@@@@%%%%###%%%%###*+==+##%@@@@@@@@@@@@
-@@@@@@@@@@@@%+=*##%%%@@%%@%#%%%***+*########**+==@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@#=+*##%%%%%%#*##*+=-::-==++###**+++-@@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@#+***##%%%%*==-=+++++====--***++++-%@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@+**##*==+*++**#@%@@@%=--++++++=-#@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@%+***=--:#@@@@@@@%*++*#+++*++=--#@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@+++*+=*=+**#%%####**##+=+++=---+@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@#===++*#**####*++*##*+=---=-::=+@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@#-====*#*++==+*#%%*=-----:::+++@@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@@@---=+**#%%%%%%*+==-:::::=***++@@@@@@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@@@@%-:-==+***##**+=:::.:-+*****+*##%%@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@@@@@@%-:---====-::::.:=+***###**+-==%@@@@@@@@@
-@@@@@@@@@@@@@@@@@@@@@@@@@@+-:::::::::-++***#######**=::@@#=#@@@@@
-@@@@@@@@@@@@@@@@@@@@@@@@@@@++++***#################*+-@@@+=+*%@@@
-@@@@@@@@@@@@@@@@@@@@@@@@@#--+*+*#%%%%##############*=@@@@@#***+++
-@@@@@@@@@@@@@@@@@@@@@@@@@..:=*++**###########%#####+#@@@@@#*****+
-@@@@@@@@@@@@@@@@@@@@@@@@@...-+*******#####%%%#####**@@@@@@++++***
-```
-
-</td>
-
-<td width="48%" valign="top">
-
-```text
-arpit@github
-──────────────────────────────────────
-
-OS          : Windows 11 + Ubuntu
-Role        : Backend Developer
-Education   : B.Tech IT
-
-Languages   : Java
-              JavaScript
-              C#
-
-Backend     : Spring Boot
-              Node.js
-              Express
-              Asp.Net
-
-Frontend    : React
-              Vue1
-
-Database    : PostgreSQL
-              MySQL
-              MongoDB
-
-DevOps      : Docker
-              Kafka
-              Git
-
-Learning    : Redis
-              Kubernetes
-              AWS
-
-Current Focus
-──────────────────────────
-✓ Microservices
-✓ System Design
-✓ Cloud
-✓ Scalable APIs
-```
-
-</td>
-</tr>
-</table>
+- MTech student in Computer Science and Information Security at **NIT Warangal** (2026 – 2028) (CGPA 9.58)
+- B.Tech in Information Technology, Jabalpur Engineering College (CGPA 8.14)
+- Built backend services with C#, ASP.NET Core, and SQL Server at **DeltaX**, and React frontends at Devnex Technologies
+- GATE CSE 2026 (AIR 1129) and GATE CSE 2025 (AIR 2217)
+- Winner of the PeerList Hackathon 2024 and the HackerRank Astra JavaScript Challenge
+- 500+ DSA problems solved, 1550+ LeetCode contest rating
 
 ---
 
-# 🚀 About Me
+## Experience
 
-```java
-public class Arpit {
-
-    String role = "Backend Developer";
-
-    String[] languages = {
-        "Java",
-        "JavaScript",
-        "C#",
-    };
-
-    String[] backend = {
-        "Spring Boot",
-        "Node.js",
-        "Microservices",
-        "Asp.Net"
-    };
-
-    String[] databases = {
-        "PostgreSQL",
-        "MySQL",
-        "MongoDB"
-    };
-
-    String[] currentlyLearning = {
-        "Redis",
-        "Kubernetes",
-        "AWS"
-    };
-}
-```
+| Role | Company | Period |
+| --- | --- | --- |
+| Associate Product Engineer Intern | **DeltaX** (Remote) | Jan 2026 – Jun 2026 |
+| Frontend Engineer Intern | **Devnex Technologies** (Remote) | Jul 2025 – Oct 2025 |
 
 ---
 
-# 🛠 Tech Stack
+## Tech Stack
+
+| Area | Technologies |
+| --- | --- |
+| **Languages** | Java, C#, JavaScript, SQL |
+| **Backend** | Spring Boot, ASP.NET Core, Node.js, Express.js |
+| **Frontend** | React, Next.js, Tailwind CSS |
+| **Databases** | SQL Server, MySQL, MongoDB |
+| **DevOps & Tools** | Docker, Kafka, Kong API Gateway, Git, Postman |
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=java,spring,js,react,nodejs,express,postgres,mysql,mongodb,docker,git,github,linux,vscode,idea" />
+  <img src="https://skillicons.dev/icons?i=java,cs,spring,dotnet,js,react,nextjs,nodejs,express,tailwind,mysql,mongodb,docker,git,github,vscode,visualstudio" alt="Tech stack icons"/>
 </p>
 
 ---
 
-# 🌟 Featured Projects
+## Featured Projects
 
-## 💰 Smart Expense Tracker
-- Spring Boot Microservices
-- JWT Authentication
-- Kafka
-- PostgreSQL
-- Docker
-- Kong API Gateway
-
-## 🔐 Authentication Service
-- Spring Security
-- JWT
-- Refresh Tokens
-- Email Verification
-- Role Based Access
-
-## 🎨 DoodleSense
-AI Sketch Recognition Project
-
-## 🌍 Geospatial AI Agent
-Natural Language GIS Analysis
-
-## 🎬 Almost Animation
-2D Animation Content
+| Project | Description | Tech |
+| --- | --- | --- |
+| **ExpenseTracker** | Microservices expense management platform with Authentication, User, Expense, and Analytics services; JWT auth, Kong API Gateway routing, and a fully containerized setup with Docker Compose | Spring Boot, Kafka, Docker, Kong, MySQL, React Native |
+| **Code2Concept** | DSA explainer and video generation platform that turns algorithm problems into multi-language explanations and synchronized Manim animations with voice narration; async job queue and polling replaced 60s+ blocking requests, eliminating HTTP 504 timeouts | React, Node.js, Express, Python, Manim, FFmpeg, Gemini API |
+| **DocX** | Real-time collaborative document editor with simultaneous multi-user editing and low-latency sync | Next.js, Socket.io, MongoDB |
 
 ---
 
-# 📊 GitHub Statistics
+## GitHub Stats
 
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=A-R-P-I-T-JAIN&show_icons=true&theme=tokyonight&hide_border=true"/>
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=A-R-P-I-T-JAIN&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=A-R-P-I-T-JAIN&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=A-R-P-I-T-JAIN&show_icons=true&theme=default&hide_border=true" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=A-R-P-I-T-JAIN&layout=compact&theme=default&hide_border=true" alt="Top languages"/>
 </p>
 
 ---
 
-# 📈 Activity Graph
+## Currently Focused On
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=A-R-P-I-T-JAIN&theme=tokyo-night&hide_border=true"/>
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=A-R-P-I-T-JAIN&theme=tokyonight&no-frame=true&margin-w=15"/>
-</p>
-
----
-
-# 🐍 Contribution Snake
-
-> Enable GitHub Actions and replace A-R-P-I-T-JAIN.
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/A-R-P-I-T-JAIN/output/github-contribution-grid-snake-dark.svg"/>
-</p>
-
----
-
-# 📚 Currently Learning
-
-- System Design
-- Distributed Systems
-- AWS
-- Kubernetes
-- Redis
-
----
-
-# 🎯 2026 Goals
-
-- Build production-grade backend systems
-- Master Spring Boot ecosystem
-- Learn Kubernetes
-- Contribute to Open Source
-- Crack top backend interviews
-
----
-
-# 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://github.com/A-R-P-I-T-JAIN">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-<a href="https://linkedin.com/in/arpit-jain-b7b940257">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="mailto:aj748694@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
-
-<a href="https://leetcode.com/arpit--jain">
-<img src="https://skillicons.dev/icons?i=leetcode"/>
-</a>
-
-</p>
-
----
-
-# ⚡ Fun Fact
-
-```java
-while(alive){
-    eat();
-    code();
-    learn();
-    build();
-    sleep();
-}
-```
+- Information security and system design through my MTech coursework
+- Distributed systems and cloud infrastructure (Kubernetes, AWS, Redis)
+- Building production-grade backend systems and contributing to open source
 
 ---
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=A-R-P-I-T-JAIN&style=for-the-badge&color=blue"/>
+  Open to discussing backend engineering, system design, and open source collaboration.
 </p>
-
-<div align="center">
-
-### ⭐ Thanks for visiting my profile!
-
-If you like my work, consider giving a ⭐ to my repositories.
-
-</div>
